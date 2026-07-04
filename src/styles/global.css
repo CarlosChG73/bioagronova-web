@@ -5,8 +5,14 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Fondo general */
+/* Fondo general unificado del sitio */
 body {
   margin: 0;
-  background-color: #f7edd8;
+  background-color: #dfe8c9;
+  color: #1f2f1d;
+}
+
+/* Mejora visual general para textos */
+p {
+  color: inherit;
 }
