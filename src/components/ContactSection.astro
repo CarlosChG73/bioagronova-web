@@ -1,0 +1,98 @@
+<!-- Sección de contacto -->
+<section id="contacto" class="bg-white px-6 py-20 md:py-24">
+  <div class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-2">
+    
+    <!-- Texto e imagen -->
+    <div>
+      <!-- Etiqueta -->
+      <p class="text-sm font-semibold uppercase tracking-[0.25em] text-[#1f6f38]">
+        Contacto
+      </p>
+
+      <!-- Título -->
+      <h2 class="mt-4 text-3xl font-bold leading-tight text-[#24351f] md:text-4xl">
+        Solicita información sobre disponibilidad o cotización
+      </h2>
+
+      <!-- Descripción -->
+      <p class="mt-6 text-lg leading-8 text-[#5f634f]">
+        Escribe tu mensaje y Bioagronova dará seguimiento a tu solicitud de forma directa.
+      </p>
+
+      <!-- Imagen de cotización -->
+      <img
+        src="/images/cotizacion.png"
+        alt="Ilustración de solicitud de cotización para Bioagronova"
+        title="Solicitud de cotización"
+        loading="lazy"
+        width="420"
+        height="360"
+        class="mt-10 w-full max-w-sm transition duration-300 hover:scale-105"
+      />
+    </div>
+
+    <!-- Formulario -->
+    <form class="rounded-3xl bg-[#f7edd8] p-6 md:p-8">
+      <!-- Campo nombre -->
+      <div>
+        <label for="name" class="block text-sm font-semibold text-[#24351f]">
+          Nombre o empresa
+        </label>
+
+        <input
+          id="name"
+          name="name"
+          type="text"
+          required
+          autocomplete="name"
+          class="mt-2 w-full rounded-2xl border border-[#e5dcc8] bg-white px-4 py-3 text-[#24351f] outline-none transition focus:border-[#1f6f38]"
+        />
+      </div>
+
+      <!-- Campo correo -->
+      <div class="mt-5">
+        <label for="email" class="block text-sm font-semibold text-[#24351f]">
+          Correo electrónico
+        </label>
+
+        <input
+          id="email"
+          name="email"
+          type="email"
+          required
+          autocomplete="email"
+          class="mt-2 w-full rounded-2xl border border-[#e5dcc8] bg-white px-4 py-3 text-[#24351f] outline-none transition focus:border-[#1f6f38]"
+        />
+      </div>
+
+      <!-- Campo mensaje -->
+      <div class="mt-5">
+        <label for="message" class="block text-sm font-semibold text-[#24351f]">
+          Mensaje
+        </label>
+
+        <textarea
+          id="message"
+          name="message"
+          rows="6"
+          required
+          class="mt-2 w-full resize-none rounded-2xl border border-[#e5dcc8] bg-white px-4 py-3 text-[#24351f] outline-none transition focus:border-[#1f6f38]"
+        ></textarea>
+      </div>
+
+      <!-- Aviso breve -->
+      <p class="mt-4 text-sm leading-6 text-[#5f634f]">
+        Tus datos serán utilizados únicamente para responder a tu solicitud.
+      </p>
+
+      <!-- Botón -->
+      <button
+        type="submit"
+        class="mt-6 w-full rounded-full bg-[#1f6f38] px-7 py-3.5 text-base font-semibold text-white transition hover:bg-[#18582d]"
+      >
+        Enviar mensaje
+      </button>
+    </form>
+
+  </div>
+</section>

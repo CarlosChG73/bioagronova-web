@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Configuración base del sitio */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Fondo general */
+body {
+  margin: 0;
+  background-color: #f7edd8;
+}
