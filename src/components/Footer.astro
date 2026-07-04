@@ -1,12 +1,12 @@
 <!-- Footer del sitio -->
-<footer class="bg-[#1f321d] px-6 py-8 text-white">
-  <div class="mx-auto max-w-6xl">
+<footer class="bg-[#1f321d] px-6 py-10 text-white">
+  <div class="mx-auto max-w-360">
     
     <!-- Contenido principal -->
-    <div class="flex flex-col gap-6 border-b border-white/15 pb-6 md:flex-row md:items-center md:justify-between">
+    <div class="flex flex-col gap-8 border-b border-white/15 pb-8 md:flex-row md:items-start md:justify-between">
       
       <!-- Identidad -->
-      <div>
+      <div class="max-w-xl">
         <a href="/" aria-label="Ir al inicio de Bioagronova">
           <img
             src="/images/logo-horizontal.png"
@@ -19,26 +19,41 @@
           />
         </a>
 
-        <p class="mt-4 max-w-lg text-sm leading-6 text-white/75">
+        <p class="mt-5 max-w-lg text-base font-medium leading-7 text-white/80">
           Frutas y verduras frescas con enfoque sustentable.
         </p>
       </div>
 
-      <!-- Navegación -->
-      <nav class="flex flex-col gap-3 text-sm text-white/80 md:items-end" aria-label="Navegación del pie de página">
-        <a href="/" class="transition duration-300 hover:scale-105 hover:text-white">
+      <!-- Navegación del footer -->
+      <nav
+        class="flex flex-col gap-3 text-base font-medium text-white/80 md:items-end"
+        aria-label="Navegación del pie de página"
+      >
+        <a
+          href="/"
+          class="transition duration-300 hover:scale-105 hover:text-[#e96b3c]"
+        >
           Inicio
         </a>
 
-        <a href="#productos" class="transition duration-300 hover:scale-105 hover:text-white">
+        <a
+          href="#productos"
+          class="transition duration-300 hover:scale-105 hover:text-[#e96b3c]"
+        >
           Productos
         </a>
 
-        <a href="#nosotros" class="transition duration-300 hover:scale-105 hover:text-white">
+        <a
+          href="#nosotros"
+          class="transition duration-300 hover:scale-105 hover:text-[#e96b3c]"
+        >
           Nosotros
         </a>
 
-        <a href="#contacto" class="transition duration-300 hover:scale-105 hover:text-white">
+        <a
+          href="#contacto"
+          class="transition duration-300 hover:scale-105 hover:text-[#e96b3c]"
+        >
           Contacto
         </a>
       </nav>
@@ -46,9 +61,13 @@
     </div>
 
     <!-- Cierre legal -->
-    <div class="pt-5 text-sm text-white/55">
+    <div class="flex flex-col gap-3 pt-6 text-sm font-medium text-white/55 md:flex-row md:items-center md:justify-between">
       <p>
         © 2026 Bioagronova. Todos los derechos reservados.
+      </p>
+
+      <p>
+        Sitio informativo de productos frescos.
       </p>
     </div>
 
