@@ -22,16 +22,21 @@
 
       <!-- Botones -->
       <div class="mt-8 flex flex-col gap-4 sm:flex-row">
+        
+        <!-- Botón principal -->
         <a
           href="#contacto"
-          class="rounded-full bg-[#1f6f38] px-7 py-3.5 text-center text-base font-semibold text-white transition hover:bg-[#18582d]"
+          title="Clic aquí"
+          class="inline-flex w-full items-center justify-center rounded-full border border-[#154d27] bg-[#1f6f38] px-8 py-4 text-center text-base font-bold text-white shadow-md shadow-[#1f6f38]/20 transition duration-300 hover:-translate-y-1 hover:scale-105 hover:border-[#0f3d1f] hover:bg-[#123d20] hover:shadow-2xl hover:shadow-[#1f6f38]/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f6f38] focus-visible:ring-offset-2 focus-visible:ring-offset-[#dfe8c9] sm:w-56"
         >
           Solicitar información
         </a>
 
+        <!-- Botón secundario con mismo tamaño -->
         <a
           href="#productos"
-          class="rounded-full border border-[#1f6f38] bg-white/40 px-7 py-3.5 text-center text-base font-semibold text-[#1f6f38] transition hover:bg-white"
+          title="Clic aquí"
+          class="inline-flex w-full items-center justify-center rounded-full border border-[#154d27] bg-[#1f6f38] px-8 py-4 text-center text-base font-bold text-white shadow-md shadow-[#1f6f38]/20 transition duration-300 hover:-translate-y-1 hover:scale-105 hover:border-[#0f3d1f] hover:bg-[#123d20] hover:shadow-2xl hover:shadow-[#1f6f38]/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f6f38] focus-visible:ring-offset-2 focus-visible:ring-offset-[#dfe8c9] sm:w-56"
         >
           Ver productos
         </a>
@@ -40,14 +45,16 @@
 
     <!-- Imagen principal -->
     <div class="flex justify-center">
-      <img
-        src="/images/hero-principal.png"
-        alt="Canasta de frutas y verduras frescas junto a cultivo hidropónico de Bioagronova"
-        title="Frutas y verduras frescas de Bioagronova"
-        width="500"
-        height="360"
-        class="w-full max-w-md transition duration-300 hover:scale-105"
-      />
+      <div class="group rounded-3xl border border-[#c5d5aa] bg-[#f7edd8] p-4 shadow-sm transition duration-300 hover:-translate-y-2 hover:border-[#1f6f38] hover:bg-white hover:shadow-xl">
+        <img
+          src="/images/hero-principal.png"
+          alt="Canasta de frutas y verduras frescas junto a cultivo hidropónico de Bioagronova"
+          title="Frutas y verduras frescas de Bioagronova"
+          width="500"
+          height="360"
+          class="w-full max-w-md transition duration-300 group-hover:scale-105"
+        />
+      </div>
     </div>
 
   </div>

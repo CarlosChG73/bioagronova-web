@@ -14,28 +14,73 @@
       />
     </a>
 
-    <!-- Navegación -->
-    <nav class="hidden items-center gap-8 text-sm font-semibold text-[#1f2f1d] md:flex" aria-label="Navegación principal">
-      <a href="#productos" class="transition hover:text-[#1f6f38]">
+    <!-- Navegación escritorio -->
+    <nav class="hidden items-center gap-8 text-sm font-bold text-[#1f2f1d] md:flex" aria-label="Navegación principal">
+      <a
+        href="#productos"
+        class="transition duration-300 hover:scale-105 hover:text-[#1f6f38]"
+      >
         Productos
       </a>
 
-      <a href="#nosotros" class="transition hover:text-[#1f6f38]">
+      <a
+        href="#nosotros"
+        class="transition duration-300 hover:scale-105 hover:text-[#1f6f38]"
+      >
         Nosotros
       </a>
 
-      <a href="#contacto" class="rounded-full bg-[#1f6f38] px-5 py-2.5 text-white transition hover:bg-[#18582d]">
+      <a
+        href="#contacto"
+        class="transition duration-300 hover:scale-105 hover:text-[#1f6f38]"
+      >
         Contacto
       </a>
     </nav>
 
-    <!-- Botón móvil -->
-    <a
-      href="#contacto"
-      class="rounded-full bg-[#1f6f38] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#18582d] md:hidden"
-    >
-      Contacto
-    </a>
+    <!-- Menú móvil -->
+    <details class="relative md:hidden">
+      <!-- Botón hamburguesa -->
+      <summary
+        class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-full border border-[#154d27] bg-[#1f6f38] text-white shadow-md shadow-[#1f6f38]/20 transition duration-300 hover:-translate-y-1 hover:scale-110 hover:border-[#0f3d1f] hover:bg-[#123d20] hover:shadow-2xl hover:shadow-[#1f6f38]/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f6f38] focus-visible:ring-offset-2 focus-visible:ring-offset-[#dfe8c9]"
+        aria-label="Abrir menú de navegación"
+        title="Abrir menú"
+      >
+        <!-- Ícono hamburguesa -->
+        <span class="flex flex-col gap-1.5">
+          <span class="block h-0.5 w-5 rounded-full bg-white"></span>
+          <span class="block h-0.5 w-5 rounded-full bg-white"></span>
+          <span class="block h-0.5 w-5 rounded-full bg-white"></span>
+        </span>
+      </summary>
+
+      <!-- Opciones del menú móvil -->
+      <nav
+        class="absolute right-0 z-50 mt-4 w-56 rounded-3xl border border-[#c5d5aa] bg-[#f7edd8] p-4 shadow-xl"
+        aria-label="Navegación móvil"
+      >
+        <a
+          href="#productos"
+          class="block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
+        >
+          Productos
+        </a>
+
+        <a
+          href="#nosotros"
+          class="mt-1 block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
+        >
+          Nosotros
+        </a>
+
+        <a
+          href="#contacto"
+          class="mt-1 block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
+        >
+          Contacto
+        </a>
+      </nav>
+    </details>
 
   </div>
 </header>

@@ -20,15 +20,17 @@
       </p>
 
       <!-- Imagen de cotización -->
-      <img
-        src="/images/cotizacion.png"
-        alt="Ilustración de solicitud de cotización para Bioagronova"
-        title="Solicitud de cotización"
-        loading="lazy"
-        width="420"
-        height="360"
-        class="mt-10 w-full max-w-sm transition duration-300 hover:scale-105"
-      />
+      <div class="group mt-10 inline-block rounded-3xl border border-[#c5d5aa] bg-[#f7edd8] p-4 shadow-sm transition duration-300 hover:-translate-y-2 hover:border-[#1f6f38] hover:bg-white hover:shadow-xl">
+        <img
+          src="/images/cotizacion.png"
+          alt="Ilustración de solicitud de cotización para Bioagronova"
+          title="Solicitud de cotización"
+          loading="lazy"
+          width="420"
+          height="360"
+          class="w-full max-w-sm transition duration-300 group-hover:scale-105"
+        />
+      </div>
     </div>
 
     <!-- Formulario -->
@@ -85,10 +87,11 @@
         Tus datos serán utilizados únicamente para responder a tu solicitud.
       </p>
 
-      <!-- Botón -->
+      <!-- Botón de envío -->
       <button
         type="submit"
-        class="mt-6 w-full rounded-full bg-[#1f6f38] px-7 py-3.5 text-base font-semibold text-white transition hover:bg-[#18582d]"
+        title="Clic aquí"
+        class="inline-flex w-full items-center justify-center rounded-full border border-[#154d27] bg-[#1f6f38] px-8 py-4 text-center text-base font-bold text-white shadow-md shadow-[#1f6f38]/20 transition duration-300 hover:-translate-y-1 hover:scale-105 hover:border-[#0f3d1f] hover:bg-[#123d20] hover:shadow-2xl hover:shadow-[#1f6f38]/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f6f38] focus-visible:ring-offset-2 focus-visible:ring-offset-[#dfe8c9] mt-6"
       >
         Enviar mensaje
       </button>
