@@ -1,9 +1,9 @@
-<!-- Header principal -->
-<header class="bg-[#dfe8c9]">
+<!-- Header principal fijo al hacer scroll -->
+<header class="sticky top-0 z-50 bg-[#dfe8c9]/95 shadow-sm backdrop-blur-md">
   <div class="mx-auto flex max-w-360 items-center justify-between px-6 py-5">
     
     <!-- Logo -->
-    <a href="/" class="flex items-center" aria-label="Ir al inicio de Bioagronova">
+    <a href="#inicio" class="flex items-center" aria-label="Volver al inicio de Bioagronova">
       <img
         src="/images/logo-horizontal.png"
         alt="Logotipo de Bioagronova"
@@ -15,7 +15,14 @@
     </a>
 
     <!-- Navegación escritorio -->
-    <nav class="hidden items-center gap-8 text-sm font-bold text-[#1f2f1d] md:flex" aria-label="Navegación principal">
+    <nav class="hidden items-center gap-7 text-sm font-bold text-[#1f2f1d] md:flex" aria-label="Navegación principal">
+      <a
+        href="#inicio"
+        class="transition duration-300 hover:scale-105 hover:text-[#1f6f38]"
+      >
+        Inicio
+      </a>
+
       <a
         href="#productos"
         class="transition duration-300 hover:scale-105 hover:text-[#1f6f38]"
@@ -31,6 +38,20 @@
       </a>
 
       <a
+        href="#calidad"
+        class="transition duration-300 hover:scale-105 hover:text-[#1f6f38]"
+      >
+        Calidad
+      </a>
+
+      <a
+        href="#sectores"
+        class="transition duration-300 hover:scale-105 hover:text-[#1f6f38]"
+      >
+        Sectores
+      </a>
+
+      <a
         href="#contacto"
         class="transition duration-300 hover:scale-105 hover:text-[#1f6f38]"
       >
@@ -39,10 +60,10 @@
     </nav>
 
     <!-- Menú móvil -->
-    <details class="relative md:hidden">
+    <details id="mobile-menu" class="relative md:hidden">
       <!-- Botón hamburguesa -->
       <summary
-        class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-full border border-[#154d27] bg-[#1f6f38] text-white shadow-md shadow-[#1f6f38]/20 transition duration-300 hover:-translate-y-1 hover:scale-110 hover:border-[#0f3d1f] hover:bg-[#123d20] hover:shadow-2xl hover:shadow-[#1f6f38]/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f6f38] focus-visible:ring-offset-2 focus-visible:ring-offset-[#dfe8c9]"
+        class="flex h-11 w-11 cursor-pointer list-none items-center justify-center rounded-full border border-[#154d27] bg-[#1f6f38] text-white shadow-md shadow-[#1f6f38]/20 transition duration-300 hover:-translate-y-1 hover:scale-110 hover:border-[#0f3d1f] hover:bg-[#123d20] hover:shadow-2xl hover:shadow-[#1f6f38]/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f6f38] focus-visible:ring-offset-2 focus-visible:ring-offset-[#dfe8c9] [&::-webkit-details-marker]:hidden"
         aria-label="Abrir menú de navegación"
         title="Abrir menú"
       >
@@ -60,22 +81,43 @@
         aria-label="Navegación móvil"
       >
         <a
+          href="#inicio"
+          class="mobile-menu-link block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
+        >
+          Inicio
+        </a>
+
+        <a
           href="#productos"
-          class="block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
+          class="mobile-menu-link mt-1 block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
         >
           Productos
         </a>
 
         <a
           href="#nosotros"
-          class="mt-1 block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
+          class="mobile-menu-link mt-1 block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
         >
           Nosotros
         </a>
 
         <a
+          href="#calidad"
+          class="mobile-menu-link mt-1 block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
+        >
+          Calidad
+        </a>
+
+        <a
+          href="#sectores"
+          class="mobile-menu-link mt-1 block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
+        >
+          Sectores
+        </a>
+
+        <a
           href="#contacto"
-          class="mt-1 block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
+          class="mobile-menu-link mt-1 block rounded-2xl px-4 py-3 text-sm font-bold text-[#1f2f1d] transition duration-300 hover:scale-[1.02] hover:bg-white hover:text-[#1f6f38]"
         >
           Contacto
         </a>
@@ -84,3 +126,17 @@
 
   </div>
 </header>
+
+<!-- Script para cerrar el menú móvil después de elegir una opción -->
+<script>
+  const mobileMenu = document.querySelector('#mobile-menu');
+  const mobileMenuLinks = document.querySelectorAll('.mobile-menu-link');
+
+  mobileMenuLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      if (mobileMenu instanceof HTMLDetailsElement) {
+        mobileMenu.open = false;
+      }
+    });
+  });
+</script>

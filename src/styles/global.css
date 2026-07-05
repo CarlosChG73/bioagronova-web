@@ -5,14 +5,38 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Fondo general unificado del sitio */
+/* Fondo general */
 body {
   margin: 0;
   background-color: #dfe8c9;
-  color: #1f2f1d;
 }
 
-/* Mejora visual general para textos */
-p {
-  color: inherit;
+/* Evita que el menú sticky tape las secciones al navegar por anclas */
+[id] {
+  scroll-margin-top: 8rem;
+}
+
+/* Espaciado general de secciones */
+main > section {
+  padding-top: 2rem !important;
+  padding-bottom: 2rem !important;
+}
+
+/* El Hero queda un poco más compacto para acercar mejor Productos */
+main > section#inicio {
+  padding-top: 1.75rem !important;
+  padding-bottom: 1.75rem !important;
+}
+
+/* Ajuste para tablet y escritorio */
+@media (min-width: 768px) {
+  main > section {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+
+  main > section#inicio {
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
 }
