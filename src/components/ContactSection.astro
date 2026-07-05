@@ -1,9 +1,24 @@
 <!-- Sección de contacto -->
-<section id="contacto" class="bg-[#dfe8c9] px-6 py-20 md:py-24">
+<section id="contacto" class="scroll-mt-32 bg-[#dfe8c9] px-6 py-20 md:py-24">
   <div class="mx-auto grid max-w-360 items-center gap-12 lg:grid-cols-[0.95fr_1.05fr] xl:gap-16">
     
-    <!-- Texto e imagen -->
-    <div class="max-w-full">
+    <!-- Imagen de contacto -->
+    <div class="order-2 flex justify-center lg:order-1 lg:justify-start">
+      <div class="group w-full max-w-md rounded-3xl border border-[#c5d5aa] bg-[#f7edd8] p-4 shadow-sm transition duration-300 hover:-translate-y-2 hover:border-[#1f6f38] hover:bg-white hover:shadow-xl sm:max-w-lg lg:max-w-xl">
+        <img
+          src="/images/cotizacion.png"
+          alt="Ilustración de solicitud de cotización para Bioagronova"
+          title="Solicita información o cotización"
+          loading="lazy"
+          width="500"
+          height="400"
+          class="w-full transition duration-300 group-hover:scale-105"
+        />
+      </div>
+    </div>
+
+    <!-- Contenido de contacto -->
+    <div class="order-1 max-w-full lg:order-2">
       <!-- Título real de sección -->
       <h2 class="inline-block text-4xl font-extrabold leading-tight text-[#1f2f1d] transition duration-300 hover:scale-[1.03] hover:text-[#e96b3c] sm:text-5xl lg:text-6xl">
         Contacto
@@ -16,86 +31,159 @@
 
       <!-- Descripción -->
       <p class="mt-6 max-w-3xl text-lg font-semibold leading-8 text-[#263821]">
-        Escribe tu mensaje y Bioagronova dará seguimiento a tu solicitud de forma directa.
+        Comparte tus datos y el tipo de producto que necesitas. Te contactaremos
+        para brindarte información sobre disponibilidad, presentación y atención.
       </p>
 
-      <!-- Imagen de cotización -->
-      <div class="group mt-10 w-full max-w-md rounded-3xl border border-[#c5d5aa] bg-[#f7edd8] p-4 shadow-sm transition duration-300 hover:-translate-y-2 hover:border-[#1f6f38] hover:bg-white hover:shadow-xl sm:max-w-lg">
-        <img
-          src="/images/cotizacion.png"
-          alt="Ilustración de solicitud de cotización para Bioagronova"
-          title="Solicitud de cotización"
-          loading="lazy"
-          width="420"
-          height="360"
-          class="w-full transition duration-300 group-hover:scale-105"
-        />
-      </div>
-    </div>
-
-    <!-- Formulario -->
-    <form class="rounded-3xl bg-white/60 p-6 shadow-sm md:p-8">
-      <!-- Campo nombre -->
-      <div>
-        <label for="name" class="block text-sm font-semibold text-[#1f2f1d]">
-          Nombre o empresa
-        </label>
-
-        <input
-          id="name"
-          name="name"
-          type="text"
-          required
-          autocomplete="name"
-          class="mt-2 w-full rounded-2xl border border-[#c5d5aa] bg-white px-4 py-3 text-[#1f2f1d] outline-none transition focus:border-[#1f6f38]"
-        />
-      </div>
-
-      <!-- Campo correo -->
-      <div class="mt-5">
-        <label for="email" class="block text-sm font-semibold text-[#1f2f1d]">
-          Correo electrónico
-        </label>
-
-        <input
-          id="email"
-          name="email"
-          type="email"
-          required
-          autocomplete="email"
-          class="mt-2 w-full rounded-2xl border border-[#c5d5aa] bg-white px-4 py-3 text-[#1f2f1d] outline-none transition focus:border-[#1f6f38]"
-        />
-      </div>
-
-      <!-- Campo mensaje -->
-      <div class="mt-5">
-        <label for="message" class="block text-sm font-semibold text-[#1f2f1d]">
-          Mensaje
-        </label>
-
-        <textarea
-          id="message"
-          name="message"
-          rows="6"
-          required
-          class="mt-2 w-full resize-none rounded-2xl border border-[#c5d5aa] bg-white px-4 py-3 text-[#1f2f1d] outline-none transition focus:border-[#1f6f38]"
-        ></textarea>
-      </div>
-
-      <!-- Aviso breve -->
-      <p class="mt-4 text-sm font-medium leading-6 text-[#33452d]">
-        Tus datos serán utilizados únicamente para responder a tu solicitud.
-      </p>
-
-      <!-- Botón de envío -->
-      <button
-        type="submit"
-        title="Clic aquí"
-        class="mt-6 inline-flex w-full items-center justify-center rounded-full border border-[#154d27] bg-[#1f6f38] px-8 py-4 text-center text-base font-bold text-white shadow-md shadow-[#1f6f38]/20 transition duration-300 hover:-translate-y-1 hover:scale-105 hover:border-[#0f3d1f] hover:bg-[#123d20] hover:shadow-2xl hover:shadow-[#1f6f38]/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f6f38] focus-visible:ring-offset-2 focus-visible:ring-offset-[#dfe8c9]"
+      <!-- Formulario -->
+      <form
+        id="contact-form"
+        class="mt-8 rounded-3xl border border-[#c5d5aa] bg-[#f7edd8] p-6 shadow-sm transition duration-300 hover:border-[#1f6f38] hover:bg-white hover:shadow-xl"
       >
-        Enviar mensaje
-      </button>
-    </form>
+        <!-- Campo oculto antispam -->
+        <input
+          type="text"
+          name="company"
+          tabindex="-1"
+          autocomplete="off"
+          class="hidden"
+        />
+
+        <!-- Nombre -->
+        <div>
+          <label for="name" class="block text-sm font-bold text-[#1f2f1d]">
+            Nombre
+          </label>
+
+          <input
+            id="name"
+            name="name"
+            type="text"
+            required
+            autocomplete="name"
+            placeholder="Tu nombre"
+            class="mt-2 w-full rounded-2xl border border-[#c5d5aa] bg-white px-4 py-3 text-base font-semibold text-[#1f2f1d] outline-none transition duration-300 placeholder:text-[#6b7a61] focus:border-[#1f6f38] focus:ring-2 focus:ring-[#1f6f38]/20"
+          />
+        </div>
+
+        <!-- Correo -->
+        <div class="mt-5">
+          <label for="email" class="block text-sm font-bold text-[#1f2f1d]">
+            Correo electrónico
+          </label>
+
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            autocomplete="email"
+            placeholder="tu.correo@ejemplo.com"
+            class="mt-2 w-full rounded-2xl border border-[#c5d5aa] bg-white px-4 py-3 text-base font-semibold text-[#1f2f1d] outline-none transition duration-300 placeholder:text-[#6b7a61] focus:border-[#1f6f38] focus:ring-2 focus:ring-[#1f6f38]/20"
+          />
+        </div>
+
+        <!-- Mensaje -->
+        <div class="mt-5">
+          <label for="message" class="block text-sm font-bold text-[#1f2f1d]">
+            Mensaje
+          </label>
+
+          <textarea
+            id="message"
+            name="message"
+            required
+            rows="5"
+            placeholder="Cuéntanos qué productos necesitas o qué información deseas recibir."
+            class="mt-2 w-full resize-none rounded-2xl border border-[#c5d5aa] bg-white px-4 py-3 text-base font-semibold text-[#1f2f1d] outline-none transition duration-300 placeholder:text-[#6b7a61] focus:border-[#1f6f38] focus:ring-2 focus:ring-[#1f6f38]/20"
+          ></textarea>
+        </div>
+
+        <!-- Mensaje de estado -->
+        <p
+          id="form-status"
+          class="mt-5 hidden rounded-2xl px-4 py-3 text-sm font-bold"
+          role="status"
+          aria-live="polite"
+        ></p>
+
+        <!-- Botón -->
+        <button
+          id="submit-button"
+          type="submit"
+          title="Clic aquí"
+          class="mt-6 inline-flex w-full items-center justify-center rounded-full border border-[#154d27] bg-[#1f6f38] px-6 py-4 text-center text-base font-bold text-white shadow-md shadow-[#1f6f38]/20 transition duration-300 hover:-translate-y-1 hover:scale-105 hover:border-[#0f3d1f] hover:bg-[#123d20] hover:shadow-2xl hover:shadow-[#1f6f38]/35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1f6f38] focus-visible:ring-offset-2 focus-visible:ring-offset-[#f7edd8]"
+        >
+          Enviar solicitud
+        </button>
+      </form>
+    </div>
 
   </div>
 </section>
+
+<!-- Script del formulario -->
+<script>
+  const contactForm = document.querySelector('#contact-form');
+  const formStatus = document.querySelector('#form-status');
+  const submitButton = document.querySelector('#submit-button');
+
+  if (
+    contactForm instanceof HTMLFormElement &&
+    formStatus instanceof HTMLParagraphElement &&
+    submitButton instanceof HTMLButtonElement
+  ) {
+    contactForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+
+      formStatus.classList.remove(
+        'hidden',
+        'bg-red-100',
+        'text-red-800',
+        'bg-green-100',
+        'text-green-800',
+      );
+
+      formStatus.classList.add('bg-[#e0e8c9]', 'text-[#1f2f1d]');
+      formStatus.textContent = 'Enviando mensaje...';
+
+      submitButton.disabled = true;
+      submitButton.textContent = 'Enviando...';
+
+      try {
+        const formData = new FormData(contactForm);
+
+        const response = await fetch('/api/contact', {
+          method: 'POST',
+          body: formData,
+        });
+
+        const result = await response.json();
+
+        formStatus.classList.remove('bg-[#e0e8c9]', 'text-[#1f2f1d]');
+
+        if (!response.ok || !result.success) {
+          formStatus.classList.add('bg-red-100', 'text-red-800');
+          formStatus.textContent =
+            result.message || 'No se pudo enviar el mensaje. Intenta nuevamente.';
+          return;
+        }
+
+        formStatus.classList.add('bg-green-100', 'text-green-800');
+        formStatus.textContent = 'Mensaje enviado correctamente. Te contactaremos pronto.';
+
+        contactForm.reset();
+      } catch (error) {
+        console.error('Error al enviar el formulario:', error);
+
+        formStatus.classList.remove('bg-[#e0e8c9]', 'text-[#1f2f1d]');
+        formStatus.classList.add('bg-red-100', 'text-red-800');
+        formStatus.textContent =
+          'No se pudo enviar el mensaje. Revisa tu conexión e intenta nuevamente.';
+      } finally {
+        submitButton.disabled = false;
+        submitButton.textContent = 'Enviar solicitud';
+      }
+    });
+  }
+</script>
