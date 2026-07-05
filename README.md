@@ -1,46 +1,58 @@
-# Astro Starter Kit: Basics
+# Bioagronova Web
 
-```sh
-npm create astro@latest -- --template basics
-```
+Sitio web informativo y comercial desarrollado para **Bioagronova**, microempresa mexicana dedicada a la producción y distribución de frutas y verduras frescas en Ciudad de México.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+El sitio está construido como una landing page responsiva con secciones de productos, información institucional, calidad, sectores de atención y formulario de contacto funcional.
 
-## 🚀 Project Structure
+## Tecnologías utilizadas
 
-Inside of your Astro project, you'll see the following folders and files:
+- Astro
+- Tailwind CSS
+- TypeScript
+- Nodemailer
+- Vercel Adapter
+- HTML
+- CSS
+- JavaScript
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+## Estructura general del sitio
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+La landing page está organizada en las siguientes secciones:
 
-## 🧞 Commands
+- Inicio
+- Productos
+- Nosotros
+- Calidad
+- Sectores
+- Contacto
 
-All commands are run from the root of the project, from a terminal:
+La navegación principal está disponible en escritorio y móvil mediante menú hamburguesa.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## Funcionalidades principales
 
-## 👀 Want to learn more?
+- Diseño responsivo para móvil, tablet y escritorio.
+- Menú sticky con navegación por anclas.
+- Menú móvil desplegable.
+- Secciones visuales con tarjetas, imágenes y efectos hover.
+- Formulario de contacto funcional.
+- Envío de mensajes por correo mediante Nodemailer.
+- Variables de entorno para proteger credenciales.
+- Adaptador de Vercel configurado para despliegue con función serverless.
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+## Instalación local
+
+Clonar el repositorio e instalar dependencias:
+
+```bash
+npm install
+
+Estado del proyecto
+Diseño responsivo aprobado.
+Navegación completa aprobada.
+Espaciado general ajustado.
+Formulario funcional probado localmente.
+Build de producción correcto.
+Preparado para despliegue en Vercel.
+Autoría
+
+Sitio desarrollado como landing page personalizada para Bioagronova.
